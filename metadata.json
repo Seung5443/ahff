@@ -1,0 +1,8 @@
+{
+  "name": "YouTuber AI Analyst",
+  "description": "A comprehensive YouTuber information analysis and conversational AI system with administrative tools and user-driven learning capabilities.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
